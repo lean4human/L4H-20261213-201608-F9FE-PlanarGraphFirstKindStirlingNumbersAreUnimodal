@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "93b4d6a5c79f7e7200958484c4f9d8802eaa91c7b226c8db41457370bc89ecdf",
-      "source": {
-        "revision": "f27c5f087a57d0c718ed5d9e281b6c872b391e7b",
-        "path": "README.md",
-        "sha256": "d6cc854abe17d8624b8f1b9571d04718b5c13806840cdd3a0d377d25951e8a23",
-        "authors": [
-          "Daniel Yaqubi",
-          "Madjid Mirzavaziri"
-        ],
-        "locator": "Section 6, Conjecture 6.1, p. 24, and Theorem 3.7, p. 5, in arXiv:2602.02046v1.",
-        "prior_credit": "Daniel Yaqubi and Madjid Mirzavaziri posed Conjecture 6.1. Their Theorem 3.7 gives the first-kind cycle-count sequence 2, 0, 5, 5, 1 for the planar five-cycle. That dip and later rise refute the claimed unimodality."
-      },
       "reading": {
         "en": {
           "statement": "For every planar graph $G$ on $n$ vertices, there exists an integer $k_0$ with $1\\le k_0\\le n$ such that\n$$s(G,1)\\le \\cdots \\le s(G,k_0)\\ge \\cdots \\ge s(G,n).$$",
@@ -36,7 +23,44 @@
           "title": "平面图第一类图斯特林数的单峰性",
           "value": "解决此猜想可判定平面性是否足以保证第一类图斯特林数的单峰性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "With one vertex the mode is the first term and there are no adjacent pairs. Endpoint modes and ties are permitted. Isolated vertices are fixed in supported permutations, and all graph components are eligible under a planar drawing.",
+        "correspondence": {
+          "conclusion": "There is one index between one and the order at which the weakly increasing prefix and weakly decreasing suffix meet. The frozen target states the conjectured affirmative assertion.",
+          "correspondence": "A plane drawing witnesses planarity, permutation orbits encode the cycles, and finite-set cardinality gives the number of supported permutations with the specified orbit count. The two families of adjacent inequalities express the two portions of the displayed chain.",
+          "definitions": "The prerequisites on page two describe partitions into singletons, edge two-cycles, and specific oriented longer cycles. A supported permutation packages the chosen successor of every vertex and its cycles are the parts of its orbit partition.",
+          "hypotheses": "The graph is finite, simple, planar, and of positive order. An arbitrary labeling by a finite initial segment is sufficient, and connectivity is unrestricted.",
+          "reviewer": "site-review-JXORWv8B6rbie6K0-Uh_JU630zZHrQwx0Ubjqgy9oIM",
+          "scope": "The source review covers the statement of Conjecture Six dot One and the ordinary definition it uses. Theorem Three dot Seven of the same paper gives the prior written disproof by specialization to the five-cycle.",
+          "source_statement": "Conjecture Six dot One on page twenty-four asks for weak unimodality of the ordinary first-kind graph counts indexed from one through the order of every planar graph."
+        },
+        "dependencies": "The source uses the ordinary first-kind graphical cycle count from Section Two. The frozen text uses Mathlib's simple graphs, finite permutations and orbit partitions, finite-set cardinalities, and real-plane topology.",
+        "domains": "Natural graph order, simple graphs on a finite vertex type, natural cycle counts, and sequence indices from one through the graph order. The mode is a bounded index, and a relabeling transports all graph and permutation data.",
+        "evidence": {
+          "audit_sha256": "999420900e4c2f29bbd635625d02db30a2e40a5aa1e5c4bce6f2191848d3ed11",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e157183c1972a4d2a8f981c5584b346286b67b4b3aa5aa98b0b389dbda729c5f"
+        },
+        "nonvacuity": "Edgeless graphs supply eligible positive-order instances. The planar five-cycle supplies an eligible graph whose first decrease and subsequent increase rule out all proposed modes.",
+        "preparer": "site-publication-f27c5f087a57d0c718ed5d9e281b6c872b391e7b",
+        "reviewer": "site-review-JXORWv8B6rbie6K0-Uh_JU630zZHrQwx0Ubjqgy9oIM",
+        "source_sha256": "d6cc854abe17d8624b8f1b9571d04718b5c13806840cdd3a0d377d25951e8a23",
+        "target_digest": "93b4d6a5c79f7e7200958484c4f9d8802eaa91c7b226c8db41457370bc89ecdf"
+      },
+      "source": {
+        "authors": [
+          "Daniel Yaqubi",
+          "Madjid Mirzavaziri"
+        ],
+        "locator": "Section 6, Conjecture 6.1, p. 24, and Theorem 3.7, p. 5, in arXiv:2602.02046v1.",
+        "path": "README.md",
+        "prior_credit": "Daniel Yaqubi and Madjid Mirzavaziri posed Conjecture 6.1. Their Theorem 3.7 gives the first-kind cycle-count sequence 2, 0, 5, 5, 1 for the planar five-cycle. That dip and later rise refute the claimed unimodality.",
+        "revision": "f27c5f087a57d0c718ed5d9e281b6c872b391e7b",
+        "sha256": "d6cc854abe17d8624b8f1b9571d04718b5c13806840cdd3a0d377d25951e8a23"
+      },
+      "state": "ready",
+      "target_digest": "93b4d6a5c79f7e7200958484c4f9d8802eaa91c7b226c8db41457370bc89ecdf"
     }
   }
 }

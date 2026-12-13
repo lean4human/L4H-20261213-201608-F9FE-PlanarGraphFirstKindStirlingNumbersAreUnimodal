@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For a singleton or an edgeless graph, the edge conditions have no instances. Graphs with at least one vertex are the ones for which the source sequence has a candidate mode.",
+      "clause": "positive-order-planar-domain",
+      "conclusion": "The drawing predicate expresses ordinary planarity. Relabeling a finite vertex set by the corresponding finite initial segment carries the drawing and all the counts with it.",
+      "definitions": "A drawing gives distinct vertex positions and continuous injective arcs on the unit interval. It fixes endpoints, excludes vertices from edge interiors, and makes distinct edge interiors disjoint.",
+      "dependencies": "The definition uses simple-graph adjacency and the usual topology of the real plane. A plane drawing supplies the witnesses, and their endpoint and intersection conditions recover a plane drawing.",
+      "hypotheses": "The target assumes positive order and a plane drawing. Ordering the endpoints selects one arc per undirected edge and leaves isolated vertices and disconnected graphs admissible.",
+      "nonvacuity": "A single vertex admits a drawing, and the straight sides of a convex pentagon give one for the five-vertex cycle. The planarity premise admits the counterexample.",
+      "quantifiers": "The target ranges over every positive natural order and every simple graph on the corresponding finite vertex set. Planarity uses existential witnesses for vertex positions and edge arcs.",
+      "scope_and_credit": "Section Two starts with a finite simple graph and Conjecture Six dot One on page twenty-four assumes planarity. The counterexample supplied by the authors' cycle polynomial is planar.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The mode may occur at either endpoint or within a plateau. At order one, the bounds force the sole possible mode and the two comparison families are empty.",
+      "clause": "graph-and-mode-quantifiers",
+      "conclusion": "One witness must satisfy both the increasing and decreasing sides. The target preserves the conjecture's assertion that each eligible graph has such a witness.",
+      "definitions": "The mode is a natural number bounded between one and the graph order, exactly the possible values of the manuscript's bounded integer index.",
+      "dependencies": "The quantifiers use the natural order, simple graphs on a finite vertex type, and the frozen drawing predicate. The integer lower bound permits a natural-number index.",
+      "hypotheses": "Positive order ensures the index interval is nonempty. The same planar graph and ordinary count are used in both families of comparisons.",
+      "nonvacuity": "At order five the candidate modes are the five indices. The five-cycle refutes the existence assertion even though the interval of admissible indices is nonempty.",
+      "quantifiers": "The quantifier order is universal in the order and graph, followed by an existential choice of mode under the two hypotheses. The mode may depend on the graph.",
+      "scope_and_credit": "The statement is Yaqubi and Mirzavaziri's Conjecture Six dot One on page twenty-four. The existential mode is part of their stated conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Fixed points give one-cycles. Each edge gives one two-cycle. A longer cycle may lie in an induced block with extra edges, provided every step of the selected cycle is an edge.",
+      "clause": "edge-supported-permutations",
+      "conclusion": "The support test and the cycle decomposition identify supported permutations with partitions into singletons, edge transpositions, and specific oriented longer cycles.",
+      "definitions": "A permutation orbit supplies a directed cyclic order. Rotation leaves the successor function intact, while reversal changes that function on a cycle of length at least three.",
+      "dependencies": "The correspondence uses the successor map in the permutation and symmetry of simple-graph adjacency. Joining the successor maps on disjoint blocks gives the inverse construction.",
+      "hypotheses": "Simple-graph adjacency is symmetric. An edge supports one transposition, and a fixed point requires no adjacent edge because its vertex is unmoved.",
+      "nonvacuity": "The identity is supported on every graph. On the five-cycle the clockwise and counterclockwise permutations are two different supported permutations.",
+      "quantifiers": "For each graph and permutation, every vertex moved by that permutation must be adjacent to its image. The test therefore applies to the closing step of every nontrivial cycle.",
+      "scope_and_credit": "Section Two defines the oriented graphical cycles and Theorem Three dot Seven confirms both the two orientations and the edge-matching interpretation of two-cycles.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For positive order, zero cycles cannot occur and the identity is the unique permutation with as many cycles as vertices. Missing coefficients, including the five-cycle's second count, are zero.",
+      "clause": "ordinary-cycle-count",
+      "conclusion": "Each qualifying permutation is counted once. This is the coefficient with the matching index in the paper's graphical cycle polynomial.",
+      "definitions": "The parts of the permutation partition are its orbits, including singleton parts. The cardinality of the filtered finite set is the ordinary first-kind count.",
+      "dependencies": "The count uses the finite permutation type, its orbit partition, finite-set filtering, and cardinality. Relabeling transports the support condition and preserves orbit counts.",
+      "hypotheses": "Membership requires graph support and the exact orbit count. The source conjecture has this ordinary count and supplies no marked-vertex condition.",
+      "nonvacuity": "Each positive-order graph contributes the identity at its final index. The five-cycle contributes at the first and third indices even though its second count is zero.",
+      "quantifiers": "For each graph and index, the filter ranges over all permutations of the finite vertex set and selects exactly those with graph support and the requested number of orbits.",
+      "scope_and_credit": "The unmarked first-kind count is from Section Two, with prior definition credit to Barghi and DeFord as cited by the authors. Problem Six dot Four concerns a separate marked count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At mode one the increasing clause has no adjacent pairs. At the last mode it covers all adjacent pairs of the sequence.",
+      "clause": "weak-increase-through-mode",
+      "conclusion": "The count at the left index is at most the count at its successor. These adjacent inequalities give the entire weakly increasing portion up to the mode.",
+      "definitions": "The clause compares the ordinary counts at adjacent indices. The weak inequality accommodates equality between successive counts.",
+      "dependencies": "The comparison uses the ordinary count and the order and successor of natural numbers. Transitivity gives the displayed chain from its adjacent inequalities.",
+      "hypotheses": "The left index is at least one and strictly below the mode. The mode is at most the graph order, so the successor is in the displayed sequence.",
+      "nonvacuity": "For any five-cycle mode of at least two, this clause applies at index one and fails because the first count is two and the second count is zero.",
+      "quantifiers": "For the mode selected for the graph, the first comparison clause is universal in the left index from one up to the index before that mode.",
+      "scope_and_credit": "The left portion of the displayed chain in the current manuscript matches the left portion of the original inequality in Conjecture Six dot One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A mode at the last term makes the decreasing clause empty. At mode one it covers all adjacent pairs, with no pairs when the sequence has one term.",
+      "clause": "weak-decrease-from-mode",
+      "conclusion": "Each successor has count at most its predecessor, and these inequalities give the full weakly decreasing tail from the mode.",
+      "definitions": "The weak comparison places the count at the successor below or equal to the count at the left index, producing the decreasing direction.",
+      "dependencies": "The same ordinary count and natural-number order are used on both sides of the mode. The two families together cover every adjacent pair exactly once.",
+      "hypotheses": "The left index is at least the mode and strictly below the order. The mode bounds and that strict inequality keep the entire pair in the displayed sequence.",
+      "nonvacuity": "At mode one on the five-cycle, the pair with left index two violates this clause because the third count is five and the second count is zero.",
+      "quantifiers": "For the same mode witness, the second comparison clause is universal in each left index from the mode up to the index before the graph order.",
+      "scope_and_credit": "The right portion of Conjecture Six dot One is encoded here. Theorem Three dot Seven supplies the third coefficient that rules out the first mode on the five-cycle.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e157183c1972a4d2a8f981c5584b346286b67b4b3aa5aa98b0b389dbda729c5f",
+  "repository": "lean4human/L4H-20261213-201608-F9FE-PlanarGraphFirstKindStirlingNumbersAreUnimodal",
+  "reviewer_operation": "site-review-JXORWv8B6rbie6K0-Uh_JU630zZHrQwx0Ubjqgy9oIM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The page twenty-four formula quantifies over planar graphs and asks for one bounded mode of the ordinary count. The six clauses cover the graph domain, quantifier order, adjacency support, count, and both directions of adjacent comparison. The registered positive-order convention makes the bounds meaningful, and the manuscript states it explicitly. The conjecture wording is faithfully encoded. The frozen manuscript's attribution states “Daniel Yaqubi and Madjid Mirzavaziri posed Conjecture 6.1. Their Theorem 3.7 gives the first-kind cycle-count sequence 2, 0, 5, 5, 1 for the planar five-cycle. That dip and later rise refute the claimed unimodality.” The cycle polynomial theorem specializes to those values, so the written result settles the conjecture in the negative. The original paper's subsequent assertion about cycles conflicts with that computation and is outside the conjecture's displayed mathematical statement.",
+  "source_digest": "d6cc854abe17d8624b8f1b9571d04718b5c13806840cdd3a0d377d25951e8a23",
+  "target_id": "proposition"
+}
