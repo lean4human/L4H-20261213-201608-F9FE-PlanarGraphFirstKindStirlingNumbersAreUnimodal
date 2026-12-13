@@ -11,19 +11,19 @@
   "schema": "mathesis.paper-targets.v1",
   "targets": {
     "proposition": {
-      "kind": "open-question",
+      "kind": "written-result",
       "state": "preparing",
       "target_digest": "93b4d6a5c79f7e7200958484c4f9d8802eaa91c7b226c8db41457370bc89ecdf",
       "source": {
-        "revision": "71a97bddcd78c17217778357c67d90509259e39c",
+        "revision": "f27c5f087a57d0c718ed5d9e281b6c872b391e7b",
         "path": "README.md",
-        "sha256": "3f400ff7d90f70944f5c24fc52af7ecedd8e56923e714d22f9ea57e83a153c1c",
+        "sha256": "d6cc854abe17d8624b8f1b9571d04718b5c13806840cdd3a0d377d25951e8a23",
         "authors": [
           "Daniel Yaqubi",
           "Madjid Mirzavaziri"
         ],
-        "locator": "Section 6, Further Work and Open Problems, Conjecture 6.1, page 24.",
-        "prior_credit": "Daniel Yaqubi and Madjid Mirzavaziri posed the conjecture and list paths, cycles, trees, lollipop graphs, and tadpole graphs as known cases."
+        "locator": "Section 6, Conjecture 6.1, p. 24, and Theorem 3.7, p. 5, in arXiv:2602.02046v1.",
+        "prior_credit": "Daniel Yaqubi and Madjid Mirzavaziri posed Conjecture 6.1. Their Theorem 3.7 gives the first-kind cycle-count sequence 2, 0, 5, 5, 1 for the planar five-cycle. That dip and later rise refute the claimed unimodality."
       },
       "reading": {
         "en": {
